@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>public_key</key>
+	<data>
+	RtIsw+p9QcvoWFDT31Bgb2kStark6qMiGeSn1XiTNTI=
+	</data>
+	<key>private_key</key>
+	<data>
+	NhcR8JxdcIYiBsZcvf2rAKDgIciZ+zgzliUVuNF9BP8=
+	</data>
+	<key>identifier</key>
+	<string>5b99f55b-f18c-3ed6-9daf-23156f1c392c</string>
+</dict>
+</plist>
